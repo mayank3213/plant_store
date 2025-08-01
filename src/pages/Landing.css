@@ -1,0 +1,21 @@
+.landing {
+  height: 100vh;
+  background-size: cover;
+  color: white;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.landing h1 {
+  font-size: 3rem;
+}
+
+.landing p {
+  font-size: 1.5rem;
+  max-width: 500px;
+  margin-bottom: 20px;
+}
